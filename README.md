@@ -65,6 +65,8 @@ CREATE TABLE assignments (
 );
 ```
 
+SQL for the data access layer is defined in `internal/data/sql/queries.sql` and compiled with [`sqlc`](https://sqlc.dev) into the `internal/data/sqlc` package. The repo includes a `sqlc.yaml` config so the generated code can be reproduced when the sqlc CLI is available.
+
 ## HTTP surface (v0)
 
 * `GET /families/{familyID}` – returns a family's full wish list, including children, each child's wishes, family-level wishes, and the members assigned to help.
